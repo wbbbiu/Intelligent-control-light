@@ -1,0 +1,36 @@
+--target=arm-none-eabi
+-mcpu=cortex-m4
+-mthumb
+-mfpu=fpv4-sp-d16
+-mfloat-abi=hard
+-std=gnu11
+-DUSE_STDPERIPH_DRIVER
+-DSTM32F40_41xxx
+-isystem
+C:/Program Files/Arm/gcc-arm-none-eabi/arm-none-eabi/include
+-isystem
+C:/Program Files/Arm/gcc-arm-none-eabi/lib/gcc/arm-none-eabi/15.2.1/include
+-ID:/STM32_project/407小灯项目/Hardware
+-ID:/STM32_project/407小灯项目/Hardware/ADC_PWM
+-ID:/STM32_project/407小灯项目/Hardware/BLE
+-ID:/STM32_project/407小灯项目/Hardware/Config
+-ID:/STM32_project/407小灯项目/Hardware/DMA
+-ID:/STM32_project/407小灯项目/Hardware/ESP8266
+-ID:/STM32_project/407小灯项目/Hardware/Events
+-ID:/STM32_project/407小灯项目/Hardware/Flash
+-ID:/STM32_project/407小灯项目/Hardware/GPIO
+-ID:/STM32_project/407小灯项目/Hardware/IoT_Protocol
+-ID:/STM32_project/407小灯项目/Hardware/Json
+-ID:/STM32_project/407小灯项目/Hardware/Json copy
+-ID:/STM32_project/407小灯项目/Hardware/Key
+-ID:/STM32_project/407小灯项目/Hardware/Led
+-ID:/STM32_project/407小灯项目/Hardware/PWM
+-ID:/STM32_project/407小灯项目/Hardware/RTC
+-ID:/STM32_project/407小灯项目/Hardware/Usart
+-ID:/STM32_project/407小灯项目/Hardware/Voice
+-ID:/STM32_project/407小灯项目/Hardware/lcd
+-ID:/STM32_project/407小灯项目/Hardware/algorithm
+-ID:/STM32_project/407小灯项目/Library
+-ID:/STM32_project/407小灯项目/Start
+-ID:/STM32_project/407小灯项目/System
+-ID:/STM32_project/407小灯项目/User
