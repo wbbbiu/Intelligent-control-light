@@ -5,6 +5,8 @@
 **技术栈：** STM32、ESP8266、UART DMA、MQTT、OneNET、SPI Flash、RTC、TIM
 PWM、DMA、WS2812、JSON、事件驱动模型
 
+**项目展示视频：** [https://b23.tv/WszYrQs](https://b23.tv/WszYrQs)
+
 ### 技术亮点
 
 - **自实现轻量级事件驱动模型：** 将 UART IDLE、按键
@@ -130,7 +132,7 @@ API处理→结果原路返回。因为传输内容始终只是文字而非音�
     之间的控制指令格式。串口接收采用 DMA + IDLE
     空闲中断机制，中断中仅完成 DMA
     数据同步与事件投递，主循环异步执行协议解析和业务分发，降低中断处理复杂度。
-
+U
 2.  typedef struct IoT_Protocol_Frame_t {
 
 3.      uint8_t head;       // 头标识
