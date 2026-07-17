@@ -16,4 +16,5 @@
 #define SPI_IN_PIN GPIO_Pin_4
 // spi引脚配置
 #define SPI SPI1
+
 #endif
